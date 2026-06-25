@@ -16,3 +16,4 @@ make sure you are using stable version of all libraries
 
 
 node_modules
+.env
