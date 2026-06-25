@@ -57,7 +57,10 @@ module.exports = (env, argv) => {
         template: "./src/index.html",
       }),
 
-      new Dotenv(),
+      new Dotenv({
+        systemvars: true,
+        silent: true,
+      }),
     ],
 
     devServer: {
