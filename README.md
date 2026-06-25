@@ -25,10 +25,8 @@ A YouTube-inspired video streaming application built with React. This project de
 * JavaScript (ES6+)
 
 ## Project Structure
-
-📁 Project Structure
+```text
 src/
-│
 ├── components/
 │   ├── Body.js
 │   ├── Button.js
@@ -54,6 +52,8 @@ src/
 ├── app.js
 ├── index.js
 └── index.css
+
+---
 
 ## Getting Started
 
