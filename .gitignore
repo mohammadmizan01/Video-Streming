@@ -1,0 +1,18 @@
+npm init
+npm i react react-dom
+npm install --save-dev webpack webpack-cli webpack-dev-server html-webpack-plugin babel-loader @babel/core @babel/preset-env @babel/preset-react postcss-loader tailwindcss autoprefixer css-loader style-loader
+npm install css-loader@^6.7.3 postcss-loader@^6.2.1 style-loader@^2.0.0 webpack-cli@^4.10.0 webpack-dev-server@^4.10.1
+npm install --save-dev @babel/plugin-transform-runtime@^7.28.5
+npm install @babel/runtime -> help to run async function
+npx tailwindcss init
+tailwind.config.js)
+(postcss.config.js)
+(src/styles/tailwind.css)
+(webpack.config.js)
+.babelrc
+
+
+make sure you are using stable version of all libraries
+
+
+node_modules
